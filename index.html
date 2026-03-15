@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>PROTA BOOST — Vitrine de Produtos Digitais | Entrega Rápida</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="ProtaBoost — Assinaturas, jogos Steam, seguidores, Free Fire. Pagamento seguro, entrega em minutos e suporte 24/7. Conquiste sua presença digital." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- SVG Icons -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;visibility:hidden" aria-hidden="true">
+      <defs>
+        <symbol id="icon-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+        <symbol id="icon-film" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></symbol>
+        <symbol id="icon-gamepad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.66 7.36a1 1 0 0 0-1.32-.64 8 8 0 1 1-10.68 0 1 1 0 0 0-1.32.64 1 1 0 0 0 .64 1.32A10 10 0 1 0 22 8a1 1 0 0 0-1.34-.64z"/></symbol>
+        <symbol id="icon-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v4a5 5 0 0 1-10 0V4z"/><path d="M7 4H5a2 2 0 0 0-2 2v2a3 3 0 0 0 3 3"/><path d="M17 4h2a2 2 0 0 1 2 2v2a3 3 0 0 1-3 3"/></symbol>
+        <symbol id="icon-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
+        <symbol id="icon-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+        <symbol id="icon-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+        <symbol id="icon-star" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+        <symbol id="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></symbol>
+        <symbol id="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></symbol>
+        <symbol id="icon-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+      </defs>
+    </svg>
+
+    <!-- SPLASH -->
+    <div class="splash" id="splash">
+      <div class="splash-bg">
+        <div class="splash-grid"></div>
+        <div class="splash-glow splash-glow-1"></div>
+        <div class="splash-glow splash-glow-2"></div>
+      </div>
+      <div class="splash-content">
+        <div class="splash-logo">
+          <div class="splash-logo-img-wrap logo-circle">
+            <img src="prota-boost.png" alt="Prota Boost" class="splash-logo-img" onerror="this.style.display='none'; this.nextElementSibling.classList.add('show')" />
+            <div class="splash-logo-svg fallback">
+              <svg viewBox="0 0 64 64" fill="none"><rect x="8" y="8" width="48" height="48" rx="12" fill="url(#splashGrad)"/><path d="M28 20L36 32L28 44H24L32 32L24 20H28Z" fill="#000"/><path d="M40 20V44H36V20H40Z" fill="#000"/><defs><linearGradient id="splashGrad" x1="8" y1="8" x2="56" y2="56"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#0066aa"/></linearGradient></defs></svg>
+            </div>
+          </div>
+          <span class="splash-prota">PROTA</span>
+          <span class="splash-boost">BOOST</span>
+        </div>
+        <p class="splash-tagline">BOOST DIGITAL • ENTREGA INSTANTÂNEA</p>
+        <div class="splash-loader">
+          <div class="splash-loader-bar" id="splashLoaderBar"></div>
+        </div>
+        <span class="splash-loading-text" id="splashLoadingText">Carregando...</span>
+      </div>
+      <div class="splash-shine"></div>
+    </div>
+
+    <div class="app" id="app">
+      <div class="page-bg"></div>
+      <div class="page-noise"></div>
+      <div class="page-scanline"></div>
+
+      <header class="topbar" id="topbar">
+        <div class="topbar-inner">
+          <a href="#hero" class="logo">
+            <span class="logo-img-wrap logo-circle">
+              <img src="prota-boost.png" alt="Prota Boost" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.classList.add('show')" />
+              <span class="logo-svg fallback">
+                <svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="url(#logoGrad)"/><path d="M18 14L26 24L18 34H14L22 24L14 14H18Z" fill="#000"/><path d="M30 14V34H26V14H30Z" fill="#000"/><defs><linearGradient id="logoGrad" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#0088bb"/></linearGradient></defs></svg>
+              </span>
+            </span>
+            <div class="logo-text">
+              <span class="logo-prota">PROTA</span>
+              <span class="logo-boost">BOOST</span>
+            </div>
+          </a>
+
+          <nav class="nav">
+            <a href="#hero">Início</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#como-funciona">Como funciona</a>
+            <a href="#vantagens">Vantagens</a>
+            <a href="#depoimentos">Depoimentos</a>
+            <a href="#garantias">Garantias</a>
+            <a href="#faq">FAQ</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+          </nav>
+
+          <a href="https://wa.me/5554984150368?text=Ol%C3%A1,%20vim%20pelo%20site%20e%20quero%20comprar." class="btn btn-whatsapp" target="_blank" rel="noopener">
+            <span class="btn-icon-wa"></span>
+            WHATSAPP
+          </a>
+
+          <button class="nav-toggle" id="navToggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+
+        <nav class="nav-mobile" id="navMobile">
+          <a href="#hero">Início</a>
+          <a href="#produtos">Produtos</a>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#vantagens">Vantagens</a>
+          <a href="#depoimentos">Depoimentos</a>
+          <a href="#garantias">Garantias</a>
+          <a href="#faq">FAQ</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="hero">
+          <div class="hero-inner">
+            <div class="hero-left">
+              <div class="hero-chip">BOOST DIGITAL · ENTREGA RÁPIDA</div>
+              <h1 class="hero-title">
+                <span class="hero-title-line" data-split>TURBINE SUA</span>
+                <span class="hero-title-neon" data-split>PRESENÇA DIGITAL</span>
+              </h1>
+              <p class="hero-sub">
+                Assinaturas, jogos Steam, seguidores e curtidas, serviços Free Fire.
+                Tudo em um só lugar, com entrega em minutos e suporte humano.
+              </p>
+              <div class="hero-actions">
+                <a href="#produtos" class="btn btn-primary btn-magnetic"><span>VER VITRINE</span></a>
+                <a href="https://wa.me/5554984150368?text=Ol%C3%A1,%20vim%20pelo%20site." class="btn btn-ghost btn-magnetic" target="_blank" rel="noopener">FALAR NO WHATS</a>
+              </div>
+              <div class="hero-trust">
+                <div class="hero-trust-item">
+                  <span class="hero-trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+                  <span>Pagamento seguro</span>
+                </div>
+                <div class="hero-trust-item">
+                  <span class="hero-trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+                  <span>Entrega em minutos</span>
+                </div>
+                <div class="hero-trust-item">
+                  <span class="hero-trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+                  <span>Suporte 24/7</span>
+                </div>
+              </div>
+            </div>
+            <div class="hero-right">
+              <div class="hero-visual">
+                <div class="hero-logo-wrap logo-circle">
+                  <img src="prota-boost.png" alt="Prota Boost" class="hero-logo-img" onerror="this.style.display='none'; this.nextElementSibling.classList.add('show')" />
+                  <div class="hero-logo-svg fallback">
+                    <svg viewBox="0 0 120 120" fill="none"><rect x="10" y="10" width="100" height="100" rx="24" fill="url(#heroLogoGrad)"/><path d="M45 35L65 60L45 85H38L58 60L38 35H45Z" fill="#000"/><path d="M72 35V85H65V35H72Z" fill="#000"/><defs><linearGradient id="heroLogoGrad" x1="10" y1="10" x2="110" y2="110"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#0066aa"/></linearGradient></defs></svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-scroll">
+            <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+            <span class="scroll-label">SCROLL</span>
+          </div>
+        </section>
+
+        <section class="section section-vitrine" id="produtos">
+          <div class="section-head">
+            <span class="section-label">Catálogo</span>
+            <h2>Vitrine de Produtos</h2>
+            <p>Filtre por categoria ou busque pelo nome. Clique em QUERO para ir direto ao WhatsApp.</p>
+          </div>
+          <div class="vitrine-toolbar">
+            <div class="vitrine-filters" id="vitrineFilters">
+              <button type="button" class="filter-pill active" data-categoria="">Todos</button>
+            </div>
+            <div class="vitrine-search-wrap">
+              <svg class="vitrine-search-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input type="search" class="vitrine-search" id="vitrineSearch" placeholder="Buscar produto..." autocomplete="off" />
+            </div>
+          </div>
+          <div class="vitrine-count" id="vitrineCount"></div>
+          <div class="cards vitrine-grid" id="vitrineGrid"></div>
+          <div class="vitrine-empty" id="vitrineEmpty" hidden>
+            <p>Nenhum produto encontrado. Tente outro filtro ou busca.</p>
+          </div>
+        </section>
+
+        <section class="section" id="como-funciona">
+          <div class="section-head">
+            <span class="section-label">Processo</span>
+            <h2>Como funciona</h2>
+            <p>Do pedido à entrega em quatro passos simples.</p>
+          </div>
+          <div class="steps steps-4">
+            <div class="step" data-reveal data-delay="0">
+              <div class="step-num">1</div>
+              <h3>Escolha o produto</h3>
+              <p>Navegue pela vitrine, filtre por categoria e clique em QUERO no item desejado.</p>
+            </div>
+            <div class="step" data-reveal data-delay="1">
+              <div class="step-num">2</div>
+              <h3>Pague com segurança</h3>
+              <p>Você é direcionado ao WhatsApp. Pagamento via PIX ou cartão, processado de forma segura.</p>
+            </div>
+            <div class="step" data-reveal data-delay="2">
+              <div class="step-num">3</div>
+              <h3>Receba na hora</h3>
+              <p>Após a confirmação, a entrega é feita em minutos. Assinaturas e jogos: instruções no WhatsApp.</p>
+            </div>
+            <div class="step" data-reveal data-delay="3">
+              <div class="step-num">4</div>
+              <h3>Suporte sempre à mão</h3>
+              <p>Dúvidas ou problemas? Nosso suporte 24/7 resolve pelo WhatsApp.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="vantagens">
+          <div class="section-head">
+            <span class="section-label">Diferenciais</span>
+            <h2>Por que a PROTA BOOST?</h2>
+            <p>O que nos torna a escolha certa para turbinar sua presença digital.</p>
+          </div>
+          <div class="grid-3 grid-6">
+            <div class="feature" data-reveal data-delay="0">
+              <div class="feature-icon feature-icon-zap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </div>
+              <h3>Entrega rápida</h3>
+              <p>Assinaturas e jogos em minutos. Seguidores e curtidas em até 24h.</p>
+            </div>
+            <div class="feature" data-reveal data-delay="1">
+              <div class="feature-icon feature-icon-shield">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h3>Pagamento seguro</h3>
+              <p>PIX e cartão com gateway confiável. Você paga só quando estiver tudo certo.</p>
+            </div>
+            <div class="feature" data-reveal data-delay="2">
+              <div class="feature-icon feature-icon-message">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </div>
+              <h3>Suporte 24/7</h3>
+              <p>Atendimento humano no WhatsApp para dúvidas e pós-venda.</p>
+            </div>
+            <div class="feature" data-reveal data-delay="3">
+              <div class="feature-icon feature-icon-zap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+              </div>
+              <h3>Catálogo completo</h3>
+              <p>Streaming, jogos, redes sociais e Free Fire em um só lugar.</p>
+            </div>
+            <div class="feature" data-reveal data-delay="4">
+              <div class="feature-icon feature-icon-shield">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+              </div>
+              <h3>Qualidade garantida</h3>
+              <p>Produtos testados e entrega conforme combinado.</p>
+            </div>
+            <div class="feature" data-reveal data-delay="5">
+              <div class="feature-icon feature-icon-message">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <h3>Disponibilidade</h3>
+              <p>Estoque sempre disponível e processamento ágil.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="numeros">
+          <div class="section-head">
+            <span class="section-label">Números</span>
+            <h2>Resultados que falam por si</h2>
+          </div>
+          <div class="grid-3 stats-grid">
+            <div class="stat" data-reveal data-delay="0">
+              <span class="stat-number" data-count="2500">0</span>
+              <span class="stat-suffix">+</span>
+              <span class="stat-label">Clientes atendidos</span>
+            </div>
+            <div class="stat" data-reveal data-delay="1">
+              <span class="stat-number">4.9</span>
+              <span class="stat-star"><svg viewBox="0 0 24 24"><use href="#icon-star"/></svg></span>
+              <span class="stat-label">Avaliação média</span>
+            </div>
+            <div class="stat" data-reveal data-delay="2">
+              <span class="stat-number" data-count="12000">0</span>
+              <span class="stat-suffix">+</span>
+              <span class="stat-label">Entregas concluídas</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-depoimentos" id="depoimentos">
+          <div class="section-head">
+            <span class="section-label">Depoimentos</span>
+            <h2>O que nossos clientes dizem</h2>
+            <p>Quem já turbinou a presença digital confia na PROTA BOOST.</p>
+          </div>
+          <div class="depoimentos-grid">
+            <div class="depoimento-card" data-reveal data-delay="0">
+              <div class="depoimento-stars">
+                <svg viewBox="0 0 24 24"><use href="#icon-star"/></svg>
+                <svg viewBox="0 0 24 24"><use href="#icon-star"/></svg>
+                <svg viewBox="0 0 24 24"><use href="#icon-star"/></svg>
+                <svg viewBox="0 0 24 24"><use href="#icon-star"/></svg>
+                <svg viewBox="0 0 24 24"><use href="#icon-star"/></svg>
+              </div>
+              <blockquote>Entrega super rápida! Comprei Netflix e em menos de 10 min já estava usando. Recomendo.</blockquote>
+              <div class="depoimento-author">
+                <span class="depoimento-avatar">M</span>
+                <span class="depoimento-name">Maria S.</span>
+              </div>
+            </div>
+            <div class="depoimento-card" data-reveal data-delay="1">
+              <div class="depoimento-stars">
+                <svg viewBox="0 0 24 24"><use href="#icon-star"/></svg>
+                <svg viewBox="0 0 24 24"><use href="#icon-star"/></svg>
+                <svg viewBox="0 0 24 24"><use href="#icon-star"/></svg>
+                <svg viewBox="0 0 24 24"><use href="#icon-star"/></svg>
+                <svg viewBox="0 0 24 24"><use href="#icon-star"/></svg>
+              </div>
+              <blockquote>Atendimento impecável. Tirei várias dúvidas no WhatsApp e foram super prestativos. Voltarei a comprar.</blockquote>
+              <div class="depoimento-author">
+                <span class="depoimento-avatar">R</span>
+                <span class="depoimento-name">Ricardo F.</span>
+              </div>
+            </div>
+            <div class="depoimento-card" data-reveal data-delay="2">
+              <div class="depoimento-stars">
+                <svg viewBox="0 0 24 24"><use href="#icon-star"/></svg>
+                <svg viewBox="0 0 24 24"><use href="#icon-star"/></svg>
+                <svg viewBox="0 0 24 24"><use href="#icon-star"/></svg>
+                <svg viewBox="0 0 24 24"><use href="#icon-star"/></svg>
+                <svg viewBox="0 0 24 24"><use href="#icon-star"/></svg>
+              </div>
+              <blockquote>Comprei seguidores e curtidas. Chegaram no prazo e o perfil ficou muito melhor. Preço justo.</blockquote>
+              <div class="depoimento-author">
+                <span class="depoimento-avatar">A</span>
+                <span class="depoimento-name">Ana L.</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-garantias" id="garantias">
+          <div class="section-head">
+            <span class="section-label">Segurança</span>
+            <h2>Garantias e confiança</h2>
+            <p>Compramos com você a responsabilidade de entregar e apoiar.</p>
+          </div>
+          <div class="garantias-grid">
+            <div class="garantia-item" data-reveal>
+              <div class="garantia-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+              <h3>Pagamento protegido</h3>
+              <p>Processamento seguro. Seus dados não são armazenados por nós.</p>
+            </div>
+            <div class="garantia-item" data-reveal>
+              <div class="garantia-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+              <h3>Entrega no prazo</h3>
+              <p>Assinaturas e jogos em minutos; redes sociais em até 24h.</p>
+            </div>
+            <div class="garantia-item" data-reveal>
+              <div class="garantia-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+              <h3>Suporte pós-venda</h3>
+              <p>Problema na entrega? Resolvemos pelo WhatsApp.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-faq" id="faq">
+          <div class="section-head">
+            <span class="section-label">Dúvidas</span>
+            <h2>Perguntas frequentes</h2>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item" data-reveal>
+              <summary class="faq-question">Como recebo o produto após pagar?</summary>
+              <div class="faq-answer">
+                <p>Assinaturas (Netflix, Prime, Spotify etc.) e jogos são entregues no WhatsApp em até poucos minutos, com instruções. Seguidores e curtidas são processados em até 24h. Você recebe confirmação quando concluído.</p>
+              </div>
+            </details>
+            <details class="faq-item" data-reveal>
+              <summary class="faq-question">O pagamento é seguro?</summary>
+              <div class="faq-answer">
+                <p>Sim. Utilizamos gateway de pagamento confiável. Você só paga após confirmar o pedido. Em caso de dúvida, fale conosco antes de pagar.</p>
+              </div>
+            </details>
+            <details class="faq-item" data-reveal>
+              <summary class="faq-question">Posso pedir reembolso?</summary>
+              <div class="faq-answer">
+                <p>Produtos digitais seguem política de não reembolso após entrega. Se houver falha na entrega (ex.: conta não ativada), nosso suporte resolve no WhatsApp.</p>
+              </div>
+            </details>
+            <details class="faq-item" data-reveal>
+              <summary class="faq-question">Como entro em contato?</summary>
+              <div class="faq-answer">
+                <p>Pelo botão verde do WhatsApp no site ou no menu. Atendemos 24/7 para dúvidas, pedidos e suporte pós-venda.</p>
+              </div>
+            </details>
+            <details class="faq-item" data-reveal>
+              <summary class="faq-question">Quais formas de pagamento aceitam?</summary>
+              <div class="faq-answer">
+                <p>Aceitamos PIX e cartão de crédito através do nosso gateway de pagamento. O link é enviado pelo WhatsApp após você escolher o produto.</p>
+              </div>
+            </details>
+            <details class="faq-item" data-reveal>
+              <summary class="faq-question">Os seguidores/curtidas são reais?</summary>
+              <div class="faq-answer">
+                <p>Trabalhamos com entrega progressiva e perfis de qualidade. Os prazos e características variam por rede; consulte no WhatsApp para o seu caso.</p>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <section class="section section-sobre" id="sobre">
+          <div class="section-head">
+            <span class="section-label">Quem somos</span>
+            <h2>Sobre a PROTA BOOST</h2>
+          </div>
+          <div class="sobre-inner" data-reveal>
+            <p class="sobre-text">
+              A <strong>PROTA BOOST</strong> nasceu para turbinar a presença digital de quem quer resultados: assinaturas de streaming, jogos para PC, crescimento em redes sociais e serviços para Free Fire. Oferecemos um catálogo completo, pagamento seguro e entrega rápida, com suporte humano no WhatsApp para você comprar com confiança.
+            </p>
+            <p class="sobre-text">
+              Nossa missão é simplificar o acesso a produtos digitais de qualidade, com preços justos e atendimento que faz a diferença. Conte conosco para elevar seu entretenimento e sua marca.
+            </p>
+          </div>
+        </section>
+
+        <section class="section section-contato" id="contato">
+          <div class="section-head">
+            <span class="section-label">Fale conosco</span>
+            <h2>Contato</h2>
+            <p>Estamos disponíveis 24 horas por dia, 7 dias por semana.</p>
+          </div>
+          <div class="contato-inner" data-reveal>
+            <div class="contato-card">
+              <div class="contato-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </div>
+              <h3>WhatsApp</h3>
+              <p>Resposta rápida para pedidos e suporte.</p>
+              <a href="https://wa.me/5554984150368?text=Ol%C3%A1,%20vim%20pelo%20site." class="btn btn-primary" target="_blank" rel="noopener">ABRIR WHATSAPP</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-cta">
+          <div class="cta-box" data-reveal>
+            <h2>Pronto para turbinar?</h2>
+            <p>Escolha seu produto na vitrine ou fale direto conosco no WhatsApp.</p>
+            <a href="https://wa.me/5554984150368?text=Ol%C3%A1,%20vim%20pelo%20site%20e%20quero%20comprar." class="btn btn-primary btn-lg btn-magnetic" target="_blank" rel="noopener">FALAR NO WHATSAPP</a>
+          </div>
+        </section>
+      </main>
+
+      <a href="https://wa.me/5554984150368?text=Ol%C3%A1,%20vim%20pelo%20site." class="floating-whats" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <span class="floating-whats-pulse"></span>
+        <span class="floating-whats-icon"></span>
+      </a>
+
+      <button type="button" class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+      </button>
+
+      <footer class="footer">
+        <div class="footer-inner">
+          <div class="footer-top">
+            <div class="footer-logo">
+              <span class="logo-img-wrap logo-img-wrap-sm logo-circle">
+                <img src="prota-boost.png" alt="" class="logo-img-sm" onerror="this.style.display='none'; this.nextElementSibling.classList.add('show')" />
+                <span class="logo-svg fallback"><svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="url(#footerLogoGrad)"/><path d="M18 14L26 24L18 34H14L22 24L14 14H18Z" fill="#000"/><path d="M30 14V34H26V14H30Z" fill="#000"/><defs><linearGradient id="footerLogoGrad" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#0088bb"/></linearGradient></defs></svg></span>
+              </span>
+              <span>PROTA BOOST</span>
+            </div>
+            <nav class="footer-nav">
+              <a href="#produtos">Produtos</a>
+              <a href="#como-funciona">Como funciona</a>
+              <a href="#faq">FAQ</a>
+              <a href="#contato">Contato</a>
+              <a href="https://wa.me/5554984150368" target="_blank" rel="noopener">WhatsApp</a>
+            </nav>
+          </div>
+          <div class="footer-payment">
+            <span class="footer-payment-label">Formas de pagamento:</span>
+            <span class="footer-badges">PIX · Cartão de crédito</span>
+          </div>
+          <p class="footer-copy">© 2026 PROTA BOOST — Boost digital profissional. Entrega rápida e suporte 24/7.</p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="products-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
